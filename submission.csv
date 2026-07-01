@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0070225,1,0.9164,ML Engineer with 6.0y experience at Swiggy; built data/ML pipelines at Swiggy; strong fit for AI Engineering role; response rate 29%
+CAND_0015057,2,0.9115,ML Engineer with 4.6y experience at Meesho; built data/ML pipelines at Meesho; strong fit for AI Engineering role; response rate 85%
+CAND_0018499,3,0.9066,Senior Machine Learning Engineer with 7.2y experience at Zomato; built data/ML pipelines at Zomato; strong fit for AI Engineering role; response rate 61%
+CAND_0010257,4,0.902,Senior Data Scientist with 6.5y experience at Google; production AI/ML work as Senior Data Scientist at Google; strong fit for AI Engineering role; response rate 72%
+CAND_0033445,5,0.9009,ML Engineer with 6.8y experience at Vedantu; built data/ML pipelines at Vedantu; strong fit for AI Engineering role; response rate 94%
+CAND_0095207,6,0.8968,Computer Vision Engineer with 4.0y experience at Ola; built data/ML pipelines at Ola; strong fit for AI Engineering role; response rate 72%
+CAND_0062413,7,0.8944,AI Research Engineer with 6.6y experience at upGrad; production AI/ML work as AI Research Engineer at upGrad; strong fit for AI Engineering role; response rate 71%
+CAND_0030946,8,0.8939,Junior ML Engineer with 6.7y experience at Yellow.ai; built data/ML pipelines at Yellow.ai; strong fit for AI Engineering role; response rate 38%
+CAND_0041669,9,0.8927,Recommendation Systems Engineer with 8.0y experience at CRED; built data/ML pipelines at CRED; strong fit for AI Engineering role; response rate 77%
+CAND_0081846,10,0.889,Lead AI Engineer with 6.7y experience at Razorpay; built data/ML pipelines at Razorpay; strong fit for AI Engineering role; response rate 73%
+CAND_0090155,11,0.8875,"ML Engineer with 5.8y experience at Swiggy; built data/ML pipelines at Swiggy; 3 core AI skills (Pinecone, Milvus, Qdrant); response rate 64%"
+CAND_0052328,12,0.8857,"Recommendation Systems Engineer with 6.5y experience at Amazon; built data/ML pipelines at Amazon; 4 core AI skills (OpenSearch, Learning to Rank, Vector Search); response rate 79%"
+CAND_0037566,13,0.8838,"Machine Learning Engineer with 6.9y experience at LinkedIn; built data/ML pipelines at LinkedIn; 4 core AI skills (Pinecone, Elasticsearch, NLP); response rate 50%"
+CAND_0008425,14,0.8829,"Senior NLP Engineer with 7.8y experience at Ola; search/ranking system experience at Ola; 4 core AI skills (Learning to Rank, Qdrant, Sentence Transformers); response rate 66%"
+CAND_0066999,15,0.8815,"Recommendation Systems Engineer with 5.9y experience at Microsoft; built data/ML pipelines at Microsoft; 4 core AI skills (OpenSearch, FAISS, BM25); response rate 63%"
+CAND_0068811,16,0.8797,"Applied ML Engineer with 8.0y experience at Freshworks; built data/ML pipelines at Freshworks; 4 core AI skills (Vector Search, Qdrant, Pinecone); response rate 42%"
+CAND_0002025,17,0.8769,"Senior AI Engineer with 5.9y experience at Apple; production AI/ML work as Senior AI Engineer at Apple; 4 core AI skills (FAISS, Sentence Transformers, NLP); response rate 80%"
+CAND_0046064,18,0.8769,"Senior NLP Engineer with 8.9y experience at Salesforce; production AI/ML work as Senior NLP Engineer at Salesforce; 4 core AI skills (Pinecone, BM25, Elasticsearch); response rate 78%"
+CAND_0071974,19,0.8769,"Senior AI Engineer with 7.8y experience at Netflix; built data/ML pipelines at Netflix; 4 core AI skills (Weaviate, BM25, Pinecone); response rate 76%"
+CAND_0054829,20,0.8768,"Computer Vision Engineer with 5.7y experience at BYJU'S; production AI/ML work as Computer Vision Engineer at BYJU'S; 2 core AI skills (Pinecone, BM25, Forecasting); response rate 75%"
+CAND_0065195,21,0.8764,"Search Engineer with 5.1y experience at CRED; built data/ML pipelines at CRED; 3 core AI skills (Elasticsearch, Qdrant, Learning to Rank); response rate 80%"
+CAND_0062247,22,0.8763,"AI Engineer with 7.3y experience at Google; search/ranking system experience at Google; 4 core AI skills (Pinecone, Vector Search, Qdrant); response rate 78%"
+CAND_0010149,23,0.8757,"ML Engineer with 6.9y experience at Glance; built data/ML pipelines at Glance; 4 core AI skills (Milvus, Vector Search, Learning to Rank); response rate 82%"
+CAND_0054100,24,0.8755,"Junior ML Engineer with 6.0y experience at Zoho; built data/ML pipelines at Zoho; 4 core AI skills (Vector Search, Semantic Search, Weaviate); response rate 79%"
+CAND_0090584,25,0.8754,"ML Engineer with 5.1y experience at Flipkart; built data/ML pipelines at Flipkart; 4 core AI skills (OpenSearch, RAG, FAISS); response rate 64%"
+CAND_0017178,26,0.8746,"ML Engineer with 4.2y experience at Swiggy; production AI/ML work as ML Engineer at Swiggy; 2 core AI skills (Information Retrieval, BM25, PEFT); response rate 85%"
+CAND_0091899,27,0.8744,"Senior Software Engineer (ML) with 5.8y experience at PhonePe; built data/ML pipelines at PhonePe; 4 core AI skills (Semantic Search, Milvus, Information Retrieval); response rate 51%"
+CAND_0010603,28,0.8743,"ML Engineer with 5.3y experience at BYJU'S; production AI/ML work as ML Engineer at BYJU'S; 2 core AI skills (OpenSearch, Information Retrieval, Image Classification); response rate 94%"
+CAND_0043318,29,0.8733,"Data Scientist with 6.2y experience at Freshworks; built data/ML pipelines at Freshworks; 4 core AI skills (RAG, Learning to Rank, Weaviate); response rate 42%"
+CAND_0021973,30,0.8724,"ML Engineer with 5.1y experience at Meesho; built data/ML pipelines at Meesho; 2 core AI skills (OpenSearch, Qdrant, Speech Recognition); response rate 42%"
+CAND_0036520,31,0.8716,"Data Scientist with 4.2y experience at Glance; production AI/ML work as Data Scientist at Glance; 4 core AI skills (BM25, Recommendation Systems, Qdrant)"
+CAND_0079387,32,0.8713,"AI Engineer with 6.9y experience at Microsoft; built data/ML pipelines at Microsoft; 4 core AI skills (Sentence Transformers, Vector Search, OpenSearch)"
+CAND_0006567,33,0.8705,"Senior AI Engineer with 7.9y experience at Meta; some ML exposure as Senior AI Engineer at Meta; 4 core AI skills (BM25, NLP, Ranking Systems)"
+CAND_0073314,34,0.8702,"Senior Software Engineer (ML) with 5.2y experience at Aganitha; built data/ML pipelines at Aganitha; 3 core AI skills (Milvus, Elasticsearch, Weaviate)"
+CAND_0007596,35,0.8692,"Junior ML Engineer with 4.4y experience at Flipkart; production AI/ML work as Junior ML Engineer at Flipkart; 3 core AI skills (Weaviate, Vector Search, Semantic Search)"
+CAND_0005260,36,0.869,"Senior NLP Engineer with 5.2y experience at Netflix; production AI/ML work as Senior NLP Engineer at Netflix; 4 core AI skills (Semantic Search, NLP, Embeddings); not marked as open to work"
+CAND_0046525,37,0.869,"Senior Machine Learning Engineer with 6.1y experience at Genpact AI; search/ranking system experience at Genpact AI; 4 core AI skills (Sentence Transformers, Qdrant, Elasticsearch)"
+CAND_0098952,38,0.8682,"AI Research Engineer with 5.5y experience at CRED; production AI/ML work as AI Research Engineer at CRED; 4 core AI skills (Recommendation Systems, NLP, OpenSearch)"
+CAND_0039983,39,0.8681,"Computer Vision Engineer with 6.6y experience at Meesho; built data/ML pipelines at Meesho; 2 core AI skills (BM25, Recommendation Systems, Machine Learning)"
+CAND_0018549,40,0.868,"Recommendation Systems Engineer with 6.8y experience at Uber; built data/ML pipelines at Uber; 4 core AI skills (Weaviate, Elasticsearch, Qdrant)"
+CAND_0009024,41,0.8676,"Search Engineer with 5.2y experience at Google; built data/ML pipelines at Google; 4 core AI skills (Recommendation Systems, OpenSearch, Qdrant)"
+CAND_0042029,42,0.8657,"Senior Data Scientist with 6.5y experience at Flipkart; search/ranking system experience at Flipkart; 4 core AI skills (NLP, RAG, Embeddings); not marked as open to work"
+CAND_0066376,43,0.8648,"Applied ML Engineer with 5.7y experience at Dream11; built data/ML pipelines at Dream11; 4 core AI skills (Learning to Rank, NLP, Information Retrieval); notice period 90 days"
+CAND_0005509,44,0.8644,"Data Scientist with 6.0y experience at Ola; production AI/ML work as Data Scientist at Ola; 1 core AI skills (Qdrant, GANs, Feature Engineering)"
+CAND_0024147,45,0.8643,"ML Engineer with 5.9y experience at Ola; production AI/ML work as ML Engineer at Ola; 4 core AI skills (Qdrant, Learning to Rank, Recommendation Systems)"
+CAND_0051004,46,0.8641,"Senior Data Scientist with 4.7y experience at CRED; built data/ML pipelines at CRED; 4 core AI skills (Qdrant, Vector Search, Embeddings)"
+CAND_0047542,47,0.8638,"Senior Software Engineer (ML) with 5.0y experience at Meesho; built data/ML pipelines at Meesho; 4 core AI skills (Learning to Rank, Weaviate, Sentence Transformers)"
+CAND_0063585,48,0.8638,"AI Research Engineer with 3.1y experience at Observe.AI; production AI/ML work as AI Research Engineer at Observe.AI; 4 core AI skills (Qdrant, Learning to Rank, Vector Search); long notice period (120 days)"
+CAND_0083852,49,0.8637,"Data Scientist with 6.0y experience at Mad Street Den; production AI/ML work as Data Scientist at Mad Street Den; 4 core AI skills (Pinecone, Sentence Transformers, Qdrant); notice period 90 days"
+CAND_0050876,50,0.8625,"Applied ML Engineer with 6.0y experience at Freshworks; built data/ML pipelines at Freshworks; 4 core AI skills (OpenSearch, Sentence Transformers, Qdrant); notice period 90 days"
+CAND_0089381,51,0.8619,"Computer Vision Engineer with 6.0y experience at Ola; production AI/ML work as Computer Vision Engineer at Ola; 4 core AI skills (BM25, Sentence Transformers, Pinecone); notice period 90 days"
+CAND_0010541,52,0.8618,"AI Research Engineer with 6.2y experience at Wysa; production AI/ML work as AI Research Engineer at Wysa; 4 core AI skills (Pinecone, Weaviate, BM25)"
+CAND_0005883,53,0.8613,"Computer Vision Engineer with 3.5y experience at Unacademy; production AI/ML work as Computer Vision Engineer at Unacademy; 3 core AI skills (Vector Search, Embeddings, NLP); not marked as open to work"
+CAND_0061244,54,0.8613,"Computer Vision Engineer with 6.2y experience at CRED; built data/ML pipelines at CRED; 3 core AI skills (Qdrant, Learning to Rank, Recommendation Systems); notice period 90 days"
+CAND_0051292,55,0.8611,"Applied ML Engineer with 5.2y experience at Freshworks; built data/ML pipelines at Freshworks; 4 core AI skills (Vector Search, NLP, RAG)"
+CAND_0086022,56,0.8606,"Senior Applied Scientist with 5.3y experience at Sarvam AI; built data/ML pipelines at Sarvam AI; 4 core AI skills (Pinecone, Embeddings, NLP)"
+CAND_0067643,57,0.8602,"AI Research Engineer with 6.0y experience at PhonePe; built data/ML pipelines at PhonePe; 4 core AI skills (Elasticsearch, Learning to Rank, NLP); not marked as open to work"
+CAND_0047907,58,0.86,"AI Research Engineer with 6.6y experience at Vedantu; built data/ML pipelines at Vedantu; 3 core AI skills (OpenSearch, NLP, Recommendation Systems); notice period 90 days"
+CAND_0044855,59,0.8592,"Senior Data Scientist with 6.6y experience at Flipkart; built data/ML pipelines at Flipkart; 4 core AI skills (Learning to Rank, OpenSearch, Information Retrieval); not marked as open to work"
+CAND_0098780,60,0.8581,"AI Research Engineer with 5.9y experience at Zomato; built data/ML pipelines at Zomato; 4 core AI skills (Semantic Search, Weaviate, Pinecone)"
+CAND_0007460,61,0.858,AI Engineer with 4.7y experience at Salesforce; built data/ML pipelines at Salesforce; long notice period (120 days)
+CAND_0022463,62,0.8575,"Junior ML Engineer with 6.5y experience at Zomato; production AI/ML work as Junior ML Engineer at Zomato; long notice period (120 days); located outside India (Toronto, Canada)"
+CAND_0072688,63,0.8573,Data Scientist with 6.9y experience at Niramai; built data/ML pipelines at Niramai; marginal fit based on overall profile
+CAND_0074225,64,0.8572,Machine Learning Engineer with 4.3y experience at Unacademy; search/ranking system experience at Unacademy; long notice period (120 days)
+CAND_0054123,65,0.8571,Applied ML Engineer with 4.7y experience at Meta; built data/ML pipelines at Meta; not marked as open to work
+CAND_0047492,66,0.8569,ML Engineer with 4.8y experience at PolicyBazaar; built data/ML pipelines at PolicyBazaar; notice period 90 days; not marked as open to work
+CAND_0015578,67,0.8564,AI Engineer with 5.4y experience at Zoho; built data/ML pipelines at Zoho; notice period 90 days
+CAND_0020877,68,0.8563,Applied ML Engineer with 5.1y experience at CRED; search/ranking system experience at CRED; not marked as open to work
+CAND_0098217,69,0.8555,ML Engineer with 6.4y experience at Glance; built data/ML pipelines at Glance; marginal fit based on overall profile
+CAND_0064904,70,0.8553,AI Engineer with 4.9y experience at LinkedIn; production AI/ML work as AI Engineer at LinkedIn; notice period 90 days
+CAND_0048690,71,0.8546,Data Scientist with 3.8y experience at PhonePe; production AI/ML work as Data Scientist at PhonePe; marginal fit based on overall profile
+CAND_0079284,72,0.8544,Machine Learning Engineer with 4.9y experience at Google; search/ranking system experience at Google; not marked as open to work
+CAND_0021490,73,0.8543,Computer Vision Engineer with 4.3y experience at BYJU'S; production AI/ML work as Computer Vision Engineer at BYJU'S; long notice period (120 days)
+CAND_0097079,74,0.8543,Computer Vision Engineer with 5.7y experience at Freshworks; built data/ML pipelines at Freshworks; notice period 90 days
+CAND_0043228,75,0.8536,Applied ML Engineer with 6.8y experience at Zoho; built data/ML pipelines at Zoho; not marked as open to work
+CAND_0011687,76,0.8518,Senior NLP Engineer with 7.8y experience at Niramai; built data/ML pipelines at Niramai; marginal fit based on overall profile
+CAND_0075249,77,0.8518,Applied ML Engineer with 6.2y experience at Zomato; built data/ML pipelines at Zomato; marginal fit based on overall profile
+CAND_0011432,78,0.8513,Senior Data Scientist with 7.6y experience at Amazon; search/ranking system experience at Amazon; marginal fit based on overall profile
+CAND_0052706,79,0.851,AI Research Engineer with 5.1y experience at Swiggy; production AI/ML work as AI Research Engineer at Swiggy; marginal fit based on overall profile
+CAND_0049896,80,0.8508,Search Engineer with 7.3y experience at Unacademy; built data/ML pipelines at Unacademy; notice period 90 days
+CAND_0079064,81,0.85,Senior Data Scientist with 5.2y experience at Niramai; search/ranking system experience at Niramai; long notice period (120 days)
+CAND_0084090,82,0.85,Junior ML Engineer with 3.9y experience at Ola; production AI/ML work as Junior ML Engineer at Ola; marginal fit based on overall profile
+CAND_0047721,83,0.8499,Senior Data Scientist with 7.0y experience at Microsoft; built data/ML pipelines at Microsoft; notice period 90 days; not marked as open to work
+CAND_0012957,84,0.8497,Search Engineer with 4.9y experience at Razorpay; built data/ML pipelines at Razorpay; long notice period (120 days); not marked as open to work
+CAND_0054546,85,0.8495,AI Research Engineer with 4.9y experience at Razorpay; built data/ML pipelines at Razorpay; notice period 90 days
+CAND_0004402,86,0.8494,AI Research Engineer with 6.0y experience at Yellow.ai; production AI/ML work as AI Research Engineer at Yellow.ai; marginal fit based on overall profile
+CAND_0007009,87,0.849,Recommendation Systems Engineer with 7.9y experience at Wysa; built data/ML pipelines at Wysa; marginal fit based on overall profile
+CAND_0078002,88,0.8485,Machine Learning Engineer with 6.3y experience at Meta; search/ranking system experience at Meta; marginal fit based on overall profile
+CAND_0039962,89,0.8479,ML Engineer with 6.5y experience at Paytm; production AI/ML work as ML Engineer at Paytm; notice period 90 days
+CAND_0075439,90,0.8478,Machine Learning Engineer with 4.3y experience at Flipkart; built data/ML pipelines at Flipkart; not marked as open to work
+CAND_0095528,91,0.8476,Senior Data Scientist with 5.3y experience at Netflix; built data/ML pipelines at Netflix; marginal fit based on overall profile
+CAND_0047327,92,0.8468,Junior ML Engineer with 5.0y experience at Vedantu; built data/ML pipelines at Vedantu; not marked as open to work
+CAND_0006557,93,0.8466,NLP Engineer with 7.9y experience at Paytm; built data/ML pipelines at Paytm; long notice period (120 days)
+CAND_0000273,94,0.8461,ML Engineer with 5.8y experience at BYJU'S; production AI/ML work as ML Engineer at BYJU'S; marginal fit based on overall profile
+CAND_0024990,95,0.8456,Junior ML Engineer with 5.2y experience at Zoho; production AI/ML work as Junior ML Engineer at Zoho; marginal fit based on overall profile
+CAND_0064256,96,0.8456,Junior ML Engineer with 6.4y experience at BYJU'S; built data/ML pipelines at BYJU'S; marginal fit based on overall profile
+CAND_0008239,97,0.845,AI Engineer with 4.0y experience at Apple; built data/ML pipelines at Apple; marginal fit based on overall profile
+CAND_0099269,98,0.8448,Data Scientist with 5.5y experience at BYJU'S; production AI/ML work as Data Scientist at BYJU'S; long notice period (120 days)
+CAND_0038206,99,0.8445,Data Scientist with 3.5y experience at BYJU'S; production AI/ML work as Data Scientist at BYJU'S; long notice period (120 days)
+CAND_0083637,100,0.8444,ML Engineer with 3.4y experience at Unacademy; built data/ML pipelines at Unacademy; marginal fit based on overall profile

@@ -1,0 +1,51 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,0.6913,Recommendation Systems Engineer with 6.0y experience at Swiggy; search/ranking system experience at Swiggy; strong fit for AI Engineering role; response rate 91%
+CAND_0000010,2,0.6385,Data Engineer with 4.6y experience at Ola; ML model development at Ola; strong fit for AI Engineering role; response rate 40%
+CAND_0000001,3,0.614,Backend Engineer with 6.9y experience at Mindtree; built data/ML pipelines at Mindtree; strong fit for AI Engineering role; response rate 34%
+CAND_0000015,4,0.5563,Software Engineer with 5.4y experience at Razorpay; some ML exposure as Software Engineer at Razorpay; strong fit for AI Engineering role; response rate 32%
+CAND_0000014,5,0.5172,Frontend Engineer with 8.4y experience at Zomato; some ML exposure as Java Developer at Acme Corp; strong fit for AI Engineering role; response rate 80%
+CAND_0000043,6,0.5094,Cloud Engineer with 8.3y experience at Swiggy; some ML exposure as .NET Developer at HCL; strong fit for AI Engineering role; response rate 4%
+CAND_0000038,7,0.4695,Java Developer with 6.7y experience at Swiggy; some ML exposure as .NET Developer at Globex Inc; strong fit for AI Engineering role; response rate 20%
+CAND_0000027,8,0.4674,DevOps Engineer with 3.9y experience at Infosys; some ML exposure as DevOps Engineer at Infosys; strong fit for AI Engineering role; response rate 58%
+CAND_0000048,9,0.4337,Mobile Developer with 9.7y experience at CRED; some ML exposure as Full Stack Developer at Cognizant; strong fit for AI Engineering role; response rate 65%
+CAND_0000035,10,0.4307,"Full Stack Developer with 4.3y experience at Globex Inc; with 1 core AI skills (Recommendation Systems, BentoML, Speech Recognition); response rate 34%"
+CAND_0000023,11,0.4205,Software Engineer with 3.7y experience at Acme Corp; some ML exposure as Frontend Engineer at Flipkart; response rate 57%
+CAND_0000007,12,0.4183,Civil Engineer with 5.5y experience at Wipro; some ML exposure as Civil Engineer at Wipro; response rate 62%
+CAND_0000011,13,0.418,"QA Engineer with 2.0y experience at Pied Piper; some ML exposure as QA Engineer at Pied Piper; 1 core AI skills (Recommendation Systems, Hugging Face Transformers); response rate 56%"
+CAND_0000032,14,0.4177,".NET Developer with 8.1y experience at Cognizant; some ML exposure as .NET Developer at Cognizant; 1 core AI skills (Embeddings, Speech Recognition); response rate 69%"
+CAND_0000026,15,0.4125,Graphic Designer with 6.8y experience at Initech; some ML exposure as Graphic Designer at Initech; response rate 59%
+CAND_0000025,16,0.4107,Frontend Engineer with 7.3y experience at Tech Mahindra; some ML exposure as Frontend Engineer at Tech Mahindra; response rate 74%
+CAND_0000039,17,0.3868,Marketing Manager with 3.9y experience at Acme Corp; some ML exposure as Marketing Manager at Acme Corp; response rate 52%
+CAND_0000021,18,0.3777,"Project Manager with 14.5y experience at Wipro; some ML exposure as Project Manager at Wipro; 4 core AI skills (Recommendation Systems, Embeddings, Pinecone); response rate 49%"
+CAND_0000005,19,0.3731,Accountant with 11.0y experience at Stark Industries; some ML exposure as Accountant at Stark Industries; response rate 37%
+CAND_0000016,20,0.3731,Accountant with 5.3y experience at Infosys; some ML exposure as Accountant at Infosys; response rate 64%
+CAND_0000022,21,0.3719,Mechanical Engineer with 1.1y experience at Hooli; production AI/ML work as Mechanical Engineer at Hooli; response rate 27%
+CAND_0000044,22,0.3623,Frontend Engineer with 5.7y experience at Tech Mahindra; some ML exposure as Frontend Engineer at Tech Mahindra; response rate 66%
+CAND_0000045,23,0.36,Project Manager with 12.2y experience at Initech; some ML exposure as Project Manager at Initech; response rate 62%
+CAND_0000029,24,0.3561,Business Analyst with 7.2y experience at Wipro; some ML exposure as Mechanical Engineer at Globex Inc; response rate 12%
+CAND_0000019,25,0.3515,Project Manager with 6.5y experience at Wayne Enterprises; some ML exposure as Project Manager at Wayne Enterprises; response rate 34%
+CAND_0000024,26,0.3469,HR Manager with 7.5y experience at TCS; production AI/ML work as Accountant at Infosys; response rate 78%
+CAND_0000020,27,0.3435,Mechanical Engineer with 6.3y experience at Wipro; production AI/ML work as Civil Engineer at Dunder Mifflin; response rate 55%
+CAND_0000018,28,0.3421,Frontend Engineer with 6.6y experience at Acme Corp; some ML exposure as Full Stack Developer at Initech; response rate 16%
+CAND_0000042,29,0.3421,HR Manager with 5.0y experience at Wayne Enterprises; production AI/ML work as HR Manager at Wayne Enterprises; response rate 58%
+CAND_0000033,30,0.3417,Graphic Designer with 8.6y experience at Wipro; some ML exposure as Graphic Designer at Wipro; response rate 8%
+CAND_0000041,31,0.3368,Operations Manager with 13.7y experience at Hooli; some ML exposure as Operations Manager at Hooli; limited directly relevant AI/ML skills; notice period 90 days
+CAND_0000002,32,0.3307,Operations Manager with 12.5y experience at Wipro; some ML exposure as Operations Manager at Wipro; 0 core AI skills (Feature Engineering); hasn't been active recently
+CAND_0000030,33,0.3293,Marketing Manager with 10.0y experience at Dunder Mifflin; some ML exposure as Sales Executive at Hooli; limited directly relevant AI/ML skills; hasn't been active recently
+CAND_0000013,34,0.3268,"Civil Engineer with 1.1y experience at Globex Inc; some ML exposure as Civil Engineer at Globex Inc; limited directly relevant AI/ML skills; located outside India (Dubai, UAE)"
+CAND_0000046,35,0.3171,"Mechanical Engineer with 7.8y experience at Hooli; some ML exposure as Mechanical Engineer at Hooli; limited directly relevant AI/ML skills; located outside India (London, UK)"
+CAND_0000050,36,0.3065,Business Analyst with 13.5y experience at Infosys; some ML exposure as Business Analyst at Infosys; 0 core AI skills (Feature Engineering); notice period 90 days
+CAND_0000036,37,0.3053,Project Manager with 11.3y experience at Initech; some ML exposure as Project Manager at Initech; 0 core AI skills (Object Detection)
+CAND_0000037,38,0.3039,"Business Analyst with 14.3y experience at Stark Industries; some ML exposure as Business Analyst at Stark Industries; 0 core AI skills (TTS); located outside India (Dubai, UAE)"
+CAND_0000004,39,0.3029,Marketing Manager with 3.8y experience at Dunder Mifflin; some ML exposure as Marketing Manager at Dunder Mifflin; 0 core AI skills (Object Detection); long notice period (120 days)
+CAND_0000049,40,0.2943,Mechanical Engineer with 11.8y experience at Wayne Enterprises; some ML exposure as Mechanical Engineer at Wayne Enterprises; limited directly relevant AI/ML skills; long notice period (120 days)
+CAND_0000017,41,0.2862,Accountant with 12.3y experience at Wipro; some ML exposure as Accountant at Wipro; limited directly relevant AI/ML skills; notice period 90 days
+CAND_0000008,42,0.28,Operations Manager with 3.6y experience at Wipro; limited directly relevant AI/ML skills; notice period 90 days
+CAND_0000040,43,0.2742,Customer Support with 1.6y experience at Globex Inc; some ML exposure as Customer Support at Globex Inc; 0 core AI skills (Weights & Biases); notice period 90 days
+CAND_0000034,44,0.2734,Business Analyst with 14.5y experience at Wipro; production AI/ML work as Business Analyst at Wipro; limited directly relevant AI/ML skills; notice period 90 days
+CAND_0000006,45,0.2663,Business Analyst with 6.0y experience at Wayne Enterprises; some ML exposure as Mechanical Engineer at Pied Piper; limited directly relevant AI/ML skills; long notice period (150 days)
+CAND_0000009,46,0.2595,Mechanical Engineer with 11.0y experience at Dunder Mifflin; some ML exposure as Mechanical Engineer at Dunder Mifflin; limited directly relevant AI/ML skills; long notice period (150 days)
+CAND_0000047,47,0.2289,Project Manager with 2.4y experience at TCS; some ML exposure as Project Manager at TCS; limited directly relevant AI/ML skills; notice period 90 days
+CAND_0000012,48,0.2241,Operations Manager with 1.1y experience at Stark Industries; limited directly relevant AI/ML skills; low recruiter response rate (16%)
+CAND_0000028,49,0.2158,"Operations Manager with 1.1y experience at Wipro; some ML exposure as Operations Manager at Wipro; limited directly relevant AI/ML skills; located outside India (Dubai, UAE)"
+CAND_0000003,50,0.1824,Customer Support with 1.1y experience at TCS; some ML exposure as Customer Support at TCS; limited directly relevant AI/ML skills; long notice period (150 days)

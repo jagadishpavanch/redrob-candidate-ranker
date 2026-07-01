@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large data files
+*.jsonl
+candidates.jsonl
+[PUB] India_runs_data_and_ai_challenge/India_runs_data_and_ai_challenge/candidates.jsonl
+
+# Outputs & Test submissions
+submission.csv
+test_submission.csv
+test.csv
+*.csv
+!sample_submission.csv
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__MACOSX/
+.agents/
+.antigravity/

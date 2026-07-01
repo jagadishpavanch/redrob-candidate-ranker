@@ -1,0 +1,427 @@
+Solution Design: Criteria-Grounded Candidate Discovery and Ranking
+
+1. Problem Overview
+
+The challenge is to rank the top 100 candidates from a 100,000-candidate JSONL pool for Redrob AI's Senior AI Engineer - Founding Team role. The correct output for the challenge is a CSV with:
+
+- candidate_id
+- rank
+- score
+- reasoning
+
+This file explains the proposed solution and directly answers the challenge questions. It does not claim that a final submission CSV has already been generated.
+
+The important constraint is that the ranking system must behave like a real production recruiting system:
+
+- CPU only.
+- No network calls during ranking.
+- Ranking runtime <= 5 minutes.
+- Memory <= 16 GB.
+- Exactly 100 final ranked candidates.
+- Explanations must be grounded in candidate facts.
+- The system must avoid keyword traps, honeypots, stale candidates, and profiles with impossible or inconsistent claims.
+
+The job description makes one thing clear: the best candidate is not the person with the most AI keywords. The best candidate is a senior, product-minded AI/search/ranking engineer who has shipped production retrieval or matching systems, understands ranking evaluation, writes Python, and is reachable enough for recruiters to engage.
+
+2. Folder Structure
+
+Workspace:
+
+- solution_design.txt
+  - This solution writeup.
+
+Challenge package:
+
+- [PUB] India_runs_data_and_ai_challenge/
+  - India_runs_data_and_ai_challenge/
+    - README.docx
+      - Bundle overview and recommended reading order.
+    - job_description.docx
+      - The target role and primary relevance definition.
+    - candidates.jsonl
+      - Full 100,000-candidate pool.
+    - sample_candidates.json
+      - Pretty-printed sample of candidate records.
+    - candidate_schema.json
+      - JSON schema for candidate fields.
+    - redrob_signals_doc.docx
+      - Explanation of behavioral and platform signals.
+    - submission_spec.docx
+      - CSV format, scoring metrics, compute constraints, honeypot warning, and review stages.
+    - sample_submission.csv
+      - Format reference only, not a quality ranking.
+    - validate_submission.py
+      - Validator for final CSV format.
+    - submission_metadata_template.yaml
+      - Metadata template for portal and repository submission.
+
+3. Proposed Solution
+
+The proposed solution is a criteria-grounded hybrid ranker.
+
+It has five layers:
+
+1. Extract explicit criteria from the job description.
+2. Retrieve likely candidates using fast CPU-friendly lexical search.
+3. Score candidates with structured features from career history, titles, skills, behavior, logistics, and consistency.
+4. Penalize traps and low-trust profiles.
+5. Produce a deterministic top-100 list with evidence-based reasoning.
+
+This approach is inspired by real-world AI sourcing systems such as Juicebox/PeopleGPT, where recruiters search for people by intent rather than simple keyword filters, and by modern job-matching research that combines semantic retrieval, structured evidence, and interpretable scoring.
+
+The key idea is simple:
+
+Do not rank candidates by how many AI words they mention. Rank them by how much evidence shows they have done the work described in the JD.
+
+4. What Differentiates This From Traditional Candidate Matching Systems?
+
+Traditional matching systems usually do one or more of the following:
+
+- Count overlapping keywords.
+- Match exact skill names.
+- Match current job title loosely.
+- Sort by a generic similarity score.
+- Treat every mention of a skill as equally trustworthy.
+
+That is not enough for this challenge because the dataset contains traps:
+
+- Candidates with many AI keywords but unrelated roles.
+- Candidates with impressive skills but no matching work history.
+- Candidates who are inactive or unlikely to respond.
+- Candidates with impossible or suspicious profile details.
+- Candidates whose experience is too research-only, consulting-only, or demo-only for the JD.
+
+The proposed approach is different because it:
+
+- Reads the JD as intent, not as a bag of words.
+- Gives career-history evidence more weight than skill tags.
+- Checks whether listed skills are supported by actual work experience.
+- Uses behavior signals as hireability modifiers.
+- Penalizes keyword stuffing and inconsistent profiles.
+- Produces short explanations grounded in the candidate record.
+
+5. Key Requirements Extracted From The JD
+
+Must-have technical requirements:
+
+- Production experience with embeddings-based retrieval systems.
+- Production experience with vector databases or hybrid search infrastructure.
+- Strong Python.
+- Hands-on ranking evaluation experience: NDCG, MRR, MAP, offline benchmarks, A/B testing, or feedback loops.
+- Ability to build systems for real users, not only demos or research prototypes.
+- Recent hands-on coding experience.
+
+Preferred technical requirements:
+
+- LLM fine-tuning, LoRA, QLoRA, or PEFT.
+- Learning-to-rank experience, including XGBoost-based or neural ranking.
+- HR-tech, recruiting-tech, marketplace, search, recommendation, or matching-product exposure.
+- Distributed systems or large-scale inference optimization.
+- Open-source AI/ML contributions or other external validation.
+
+Career and seniority requirements:
+
+- Roughly 5-9 years of experience, with 6-8 years being especially attractive.
+- Senior judgment, not just title seniority.
+- Product-company experience is preferred over pure services experience.
+- Evidence of shipping and operating systems in production.
+
+Location and logistics requirements:
+
+- Pune or Noida preferred.
+- India-based candidates in Hyderabad, Pune, Mumbai, Delhi NCR, Bangalore, Gurgaon, and similar Tier-1 cities are strong.
+- Willingness to relocate helps if the candidate is not already near Pune/Noida.
+- Shorter notice period is better.
+- Active, responsive, verified candidates are more actionable.
+
+Negative requirements:
+
+- Pure research-only background without production deployment.
+- AI experience limited to recent LangChain/OpenAI wrapper demos.
+- Senior candidates who have not written production code recently.
+- Consulting-only career with no product-company experience.
+- Primary expertise in computer vision, speech, or robotics without NLP/search/retrieval depth.
+- Title chasing and very short job tenures.
+- Closed-source-only work with no external validation.
+
+6. Most Important Candidate Signals
+
+The most important signals are:
+
+1. Career-history evidence
+   - Has the candidate actually built retrieval, ranking, recommendation, search, semantic search, or matching systems?
+   - Did they deploy to real users?
+   - Did they handle scale, monitoring, index refresh, evaluation, or regression?
+
+2. Current and past titles
+   - Strong titles include Search Engineer, Ranking Engineer, Recommendation Systems Engineer, ML Engineer, NLP Engineer, Applied ML Engineer, Senior AI Engineer, and Software Engineer (ML).
+   - Weak titles include Marketing Manager, Content Writer, HR Manager, Sales Executive, Accountant, Graphic Designer, or other unrelated roles unless the career history clearly proves otherwise.
+
+3. Skill credibility
+   - Python matters heavily.
+   - Retrieval/search stack matters: FAISS, Milvus, Qdrant, Pinecone, Weaviate, Elasticsearch, OpenSearch, sentence-transformers, BGE, E5, embeddings.
+   - Evaluation skills matter: NDCG, MRR, MAP, learning-to-rank, A/B testing, offline/online feedback loops.
+   - LLM/fine-tuning skills help, but they should not dominate retrieval/ranking evidence.
+
+4. Product-company context
+   - Product, SaaS, AI/ML, HR-tech, marketplace, fintech, search, recommendation, and user-facing platform experience are valuable.
+
+5. Experience band and recency
+   - 5-9 years is the target range.
+   - Recent hands-on engineering work is more important than old architecture-only leadership.
+
+6. Redrob behavioral signals
+   - last_active_date
+   - open_to_work_flag
+   - recruiter_response_rate
+   - avg_response_time_hours
+   - profile_views_received_30d
+   - saved_by_recruiters_30d
+   - interview_completion_rate
+   - offer_acceptance_rate
+   - notice_period_days
+   - preferred_work_mode
+   - willing_to_relocate
+   - github_activity_score
+   - verified_email
+   - verified_phone
+   - linkedin_connected
+
+7. Consistency and trust
+   - Skill durations should make sense.
+   - Expert skills should not all have zero duration.
+   - Career dates should align with total experience.
+   - The summary, title, skills, and work history should tell a coherent story.
+
+7. How The Solution Evaluates Fit Beyond Keyword Matching
+
+The system checks whether candidate claims are supported by evidence.
+
+Examples:
+
+- A candidate who lists "Pinecone" but has no search, retrieval, ML, or production engineering history gets limited credit.
+- A candidate who never says "RAG" but describes semantic retrieval or recommendation systems in production gets strong credit.
+- A candidate with many AI skills but a non-engineering career path gets a role-mismatch penalty.
+- A candidate with strong ML experience but mostly computer vision or speech gets partial credit, because the JD emphasizes NLP, search, ranking, and retrieval.
+- A technically strong candidate with poor activity and low response rate is down-weighted because hiring actionability is low.
+
+This makes the system more robust than keyword matching because it scores evidence, credibility, recency, and hireability.
+
+8. Retrieval, Scoring, and Ranking
+
+Stage 1: Build candidate text
+
+For each candidate, construct a normalized document from:
+
+- profile.headline
+- profile.summary
+- profile.current_title
+- profile.current_industry
+- career_history titles
+- career_history descriptions
+- skill names
+- skill proficiency
+- skill duration
+- certifications
+- education
+
+Career history and current title should receive higher weight than the skills list.
+
+Stage 2: Fast retrieval
+
+Use CPU-friendly retrieval:
+
+- BM25 or TF-IDF.
+- Field boosts for career history and current title.
+- Synonym expansion for important JD concepts.
+
+Example synonym groups:
+
+- retrieval: semantic search, vector search, dense retrieval, hybrid search, RAG retrieval
+- ranking: learning-to-rank, recommender systems, recommendations, search relevance, NDCG, MRR, MAP
+- vector databases: FAISS, Milvus, Qdrant, Pinecone, Weaviate, Elasticsearch, OpenSearch
+- production: shipped, deployed, scaled, monitoring, real users, A/B test, regression, index refresh
+
+Stage 3: Structured feature scoring
+
+For each recalled candidate, compute features:
+
+- role_career_evidence
+- core_technical_fit
+- retrieval_search_fit
+- ranking_evaluation_fit
+- python_fit
+- product_company_fit
+- seniority_fit
+- hands_on_recency_fit
+- location_fit
+- availability_fit
+- behavior_fit
+- consistency_fit
+- anti_signal_penalty
+
+Stage 4: Honeypot and trap checks
+
+Penalize:
+
+- Keyword stuffing without matching work history.
+- Too many expert skills with low duration or low evidence.
+- Unrelated current title with AI skills pasted in.
+- Impossible career or skill timelines.
+- Pure research-only profiles.
+- Consulting-only profiles with no product deployment.
+- Stale profiles with low response rate.
+
+Stage 5: Behavioral hireability modifier
+
+Behavior should modify fit, not replace fit.
+
+Positive behavioral signals:
+
+- open_to_work_flag is true
+- recent last_active_date
+- high recruiter_response_rate
+- low avg_response_time_hours
+- high saved_by_recruiters_30d
+- high interview_completion_rate
+- reasonable offer_acceptance_rate
+- short notice_period_days
+- verified email and phone
+- meaningful github_activity_score
+- willing_to_relocate when location is not ideal
+
+Negative behavioral signals:
+
+- inactive for a long time
+- low response rate
+- slow response time
+- high notice period
+- not verified
+- not willing to relocate when location is poor
+
+Stage 6: Final ranking
+
+Sort by final_score descending. Break ties deterministically by candidate_id ascending or another fixed secondary key.
+
+For each top-100 candidate, generate a 1-2 sentence reason using only candidate facts:
+
+- title
+- years of experience
+- strongest JD-aligned evidence
+- relevant technical stack
+- one behavioral or logistics signal
+- honest concern if applicable
+
+9. Models, Algorithms, and Heuristics
+
+Recommended components:
+
+- BM25 or TF-IDF for first-pass retrieval.
+- Field-weighted lexical scoring.
+- Skill ontology and synonym mapping.
+- Normalized numeric feature scoring.
+- Rule-based JD criteria extraction.
+- Bounded behavioral multipliers.
+- Consistency and honeypot heuristics.
+- Optional precomputed local embeddings, if generated before the ranking step.
+- Optional learning-to-rank model if reliable labels or synthetic labels are created offline.
+
+The baseline should be interpretable and CPU-friendly. It should not call GPT, Claude, Gemini, Cohere, or any hosted LLM during ranking.
+
+Why not call an LLM per candidate:
+
+- Network calls are disallowed during ranking.
+- 100,000 LLM calls will not fit the time budget.
+- LLM-only scoring is harder to reproduce.
+- Manual review rewards defensible engineering and evidence-based reasoning.
+
+10. Signal Combination
+
+Recommended score weights:
+
+- 45% role and career evidence
+- 25% core technical fit
+- 15% ranking, evaluation, and product-system evidence
+- 10% behavioral hireability
+- 5% logistics, location, and notice-period fit
+
+Formula:
+
+base_fit =
+  0.45 * role_career_evidence
+  + 0.25 * core_technical_fit
+  + 0.15 * evaluation_product_system_fit
+  + 0.10 * behavioral_hireability
+  + 0.05 * logistics_fit
+
+final_score =
+  clamp(base_fit * behavior_multiplier * consistency_multiplier - anti_signal_penalty, 0, 1)
+
+Important details:
+
+- behavior_multiplier should be bounded, for example 0.85 to 1.10.
+- consistency_multiplier should reduce suspicious profiles.
+- anti_signal_penalty should strongly reduce keyword-stuffer and honeypot-like profiles.
+- Technical relevance should remain the core of the ranking.
+
+11. Direct Answers To The Required Questions
+
+What is your proposed solution?
+
+A criteria-grounded hybrid candidate ranker that extracts explicit JD requirements, retrieves candidates with BM25/TF-IDF and synonym expansion, scores structured evidence from career history, skills, behavior, logistics, and consistency, penalizes traps, and outputs a deterministic top-100 ranking with evidence-based reasoning.
+
+What differentiates your approach from traditional candidate matching systems?
+
+It does not rely on keyword overlap alone. It checks whether skills are supported by career evidence, weighs production retrieval/ranking experience more than isolated skill tags, uses behavioral signals for hireability, detects inconsistent profiles, and produces transparent reasons tied to actual candidate facts.
+
+What are the key requirements extracted from the JD?
+
+Production embeddings/retrieval experience, vector or hybrid search infrastructure, strong Python, ranking evaluation expertise, product-company engineering experience, recent hands-on coding, senior judgment around 5-9 years, product-minded shipping attitude, India/Pune/Noida or relocation fit, responsiveness, and availability.
+
+Which candidate signals are most important for determining relevance?
+
+The strongest signals are career-history evidence, relevant current and past titles, credible retrieval/search/ranking skills, evaluation experience, product-company context, years of experience, recent hands-on work, location fit, Redrob behavioral activity, and consistency across the profile.
+
+How does your solution evaluate candidate fit beyond keyword matching?
+
+It verifies whether terms in the skills list are supported by titles, work descriptions, skill duration, proficiency, endorsements, assessments, and production context. It also recognizes semantically equivalent evidence such as recommendation systems or semantic search even when exact JD words are missing.
+
+How does your system retrieve, score, and rank candidates?
+
+It builds a field-weighted candidate document, retrieves a broad set with BM25/TF-IDF and synonym expansion, computes structured JD-fit features, applies honeypot and consistency checks, adjusts scores with bounded behavioral and logistics modifiers, then sorts candidates by final score with deterministic tie-breaking.
+
+What models, algorithms, or heuristics are used?
+
+BM25 or TF-IDF, field-weighted lexical scoring, skill ontology expansion, normalized numeric feature scoring, rule-based JD criteria extraction, bounded behavioral multipliers, consistency checks, honeypot heuristics, optional precomputed local embeddings, and optionally an offline learning-to-rank model if dependable labels are available.
+
+How are multiple candidate signals combined into a final ranking?
+
+Signals are combined through an interpretable weighted score: 45% role/career evidence, 25% core technical fit, 15% ranking/evaluation/product-system evidence, 10% behavioral hireability, and 5% logistics/location/notice fit. The score is adjusted by bounded behavior and consistency multipliers and reduced by anti-signal penalties before final sorting.
+
+12. Recommended Platforms
+
+Use these platforms for the next implementation stage:
+
+- GitHub
+  - Required for the challenge code repository, README, metadata file, and reproducibility instructions.
+
+- Local Python environment
+  - Best for running the full 100,000-candidate ranking under CPU-only constraints.
+
+- Docker
+  - Best for reproducible Stage 3 review. The repository should ideally include a Dockerfile or at least a single reproducible command.
+
+- Hugging Face Spaces with Gradio
+  - Best sandbox/demo platform. Use it for small-sample ranking, file upload, and CSV preview.
+
+- Streamlit Community Cloud
+  - Good alternative if a dashboard-style UI is preferred.
+
+Avoid hosted LLM APIs, paid vector databases, GPU-only workflows, and anything that requires network access during ranking.
+
+13. Source Inspiration
+
+- Juicebox / PeopleGPT: https://juicebox.ai/
+- PeopleSearchBench: https://arxiv.org/abs/2603.27476
+- JobMatchAI: https://arxiv.org/abs/2603.14558
+
